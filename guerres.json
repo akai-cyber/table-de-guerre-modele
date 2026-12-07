@@ -6999,7 +6999,7 @@
   },
   {
    "adv": {
-    "a": 20,
+    "a": 21,
     "b": "https://api-assets.clashofclans.com/badges/70/T8l5K_hg4zzqrLZqmgX9OoAhSwBlV7KtQa12imnAGsw.png",
     "e": 44,
     "n": "sabahan..",
@@ -7008,11 +7008,11 @@
    },
    "apm": 2,
    "clan": {
-    "a": 16,
+    "a": 19,
     "b": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
-    "e": 35,
+    "e": 38,
     "n": "[T]_H_[M]",
-    "p": 78.27,
+    "p": 84.73,
     "t": "#2CJURJQC0"
    },
    "debut": "2026-12-06T16:01:44.000Z",
@@ -7033,7 +7033,18 @@
      "th": 14
     },
     {
-     "a": [],
+     "a": [
+      {
+       "d": "#QU0V22QR2",
+       "dpos": 2,
+       "dth": 12,
+       "du": 127,
+       "e": 2,
+       "ne": 1,
+       "o": 40,
+       "p": 71
+      }
+     ],
      "de": {
       "e": 3,
       "n": 1,
@@ -7055,6 +7066,16 @@
        "ne": 3,
        "o": 9,
        "p": 100
+      },
+      {
+       "d": "#QU0V22QR2",
+       "dpos": 2,
+       "dth": 12,
+       "du": 141,
+       "e": 1,
+       "ne": 1,
+       "o": 38,
+       "p": 78
       }
      ],
      "de": {
@@ -7104,7 +7125,7 @@
      ],
      "de": {
       "e": 3,
-      "n": 1,
+      "n": 2,
       "p": 100
      },
      "n": "Kévin",
@@ -7280,6 +7301,16 @@
        "ne": 3,
        "o": 8,
        "p": 100
+      },
+      {
+       "d": "#GVJLGVLLP",
+       "dpos": 14,
+       "dth": 8,
+       "du": 110,
+       "e": 3,
+       "ne": 1,
+       "o": 39,
+       "p": 100
       }
      ],
      "de": {
@@ -7371,7 +7402,7 @@
      "th": 8
     }
    ],
-   "maj": "2026-12-07T02:46:42.349Z",
+   "maj": "2026-12-07T12:11:35.420Z",
    "prep": "2026-12-05T17:01:44.000Z",
    "res": null,
    "taille": 15,
