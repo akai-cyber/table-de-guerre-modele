@@ -7895,6 +7895,243 @@
   {
    "adv": {
     "a": 4,
+    "b": "https://api-assets.clashofclans.com/badges/70/6vxx8pKBQXNp7oyueSBp_lfyG0OL4t5wV642Xx2Xkaw.png",
+    "e": 12,
+    "n": "شهریور 95",
+    "p": 40,
+    "t": "#LLUYUJVJ"
+   },
+   "apm": 2,
+   "clan": {
+    "a": 8,
+    "b": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
+    "e": 19,
+    "n": "[T]_H_[M]",
+    "p": 65.5,
+    "t": "#2CJURJQC0"
+   },
+   "debut": "2026-12-10T22:41:21.000Z",
+   "etat": "inWar",
+   "fin": "2026-12-11T23:32:52.000Z",
+   "id": "c-20261209T234121.000Z",
+   "m": [
+    {
+     "a": [
+      {
+       "d": "#GG9Q2PVGQ",
+       "dpos": 1,
+       "dth": 15,
+       "du": 81,
+       "e": 3,
+       "ne": 3,
+       "o": 8,
+       "p": 100
+      },
+      {
+       "d": "#288LPYYV2",
+       "dpos": 2,
+       "dth": 14,
+       "du": 103,
+       "e": 3,
+       "ne": 3,
+       "o": 9,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "kader",
+     "pos": 1,
+     "t": "#L8RYP0U8L",
+     "th": 18
+    },
+    {
+     "a": [
+      {
+       "d": "#9PCUJ98UP",
+       "dpos": 3,
+       "dth": 13,
+       "du": 94,
+       "e": 2,
+       "ne": 1,
+       "o": 12,
+       "p": 73
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Jah's 2",
+     "pos": 2,
+     "t": "#G8CC288CR",
+     "th": 14
+    },
+    {
+     "a": [
+      {
+       "d": "#9PCUJ98UP",
+       "dpos": 3,
+       "dth": 13,
+       "du": 98,
+       "e": 1,
+       "ne": 1,
+       "o": 2,
+       "p": 51
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "lko",
+     "pos": 3,
+     "t": "#QLC8LUVUQ",
+     "th": 12
+    },
+    {
+     "a": [
+      {
+       "d": "#9PUJYCRL2",
+       "dpos": 4,
+       "dth": 12,
+       "du": 130,
+       "e": 2,
+       "ne": 2,
+       "o": 10,
+       "p": 82
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "helma",
+     "pos": 4,
+     "t": "#Q290YP8V",
+     "th": 12
+    },
+    {
+     "a": [
+      {
+       "d": "#QP9G9V20C",
+       "dpos": 5,
+       "dth": 11,
+       "du": 110,
+       "e": 3,
+       "ne": 3,
+       "o": 1,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Kévin",
+     "pos": 5,
+     "t": "#R9Y20PC9Y",
+     "th": 10
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Boulls02",
+     "pos": 6,
+     "t": "#GC2P0P2LR",
+     "th": 9
+    },
+    {
+     "a": [
+      {
+       "d": "#9PY82VL88",
+       "dpos": 7,
+       "dth": 9,
+       "du": 71,
+       "e": 3,
+       "ne": 3,
+       "o": 3,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "ZorTex",
+     "pos": 7,
+     "t": "#R0V9L9Y82",
+     "th": 9
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Jean Peuxplus",
+     "pos": 8,
+     "t": "#GLY9QYYL2",
+     "th": 9
+    },
+    {
+     "a": [
+      {
+       "d": "#QU8LLG2UR",
+       "dpos": 9,
+       "dth": 8,
+       "du": 90,
+       "e": 3,
+       "ne": 3,
+       "o": 11,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "helma89",
+     "pos": 9,
+     "t": "#R8CYRC2UG",
+     "th": 8
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Chacha",
+     "pos": 10,
+     "t": "#R22QCYYYV",
+     "th": 8
+    }
+   ],
+   "maj": "2026-12-11T07:49:25.276Z",
+   "prep": "2026-12-09T23:41:21.000Z",
+   "res": null,
+   "taille": 10,
+   "type": "c"
+  },
+  {
+   "adv": {
+    "a": 4,
     "b": "https://api-assets.clashofclans.com/badges/70/dj3ZfJvmf1yg0G7ZyjTi0Cw0nTdQVuP7zm3l4pkV15k.png",
     "e": 11,
     "n": "Kurd clan",
