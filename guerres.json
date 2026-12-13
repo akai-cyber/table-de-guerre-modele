@@ -8131,6 +8131,189 @@
   },
   {
    "adv": {
+    "a": 7,
+    "b": "https://api-assets.clashofclans.com/badges/70/z_AY-3oj41_qb7jXFJ6IjjtOwU6G7QEQD82CMBOTAoY.png",
+    "e": 15,
+    "n": "baka babes",
+    "p": 55.6,
+    "t": "#2UY8JPVU8"
+   },
+   "apm": 2,
+   "clan": {
+    "a": 3,
+    "b": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
+    "e": 6,
+    "n": "[T]_H_[M]",
+    "p": 29,
+    "t": "#2CJURJQC0"
+   },
+   "debut": "2026-12-13T02:59:32.000Z",
+   "etat": "inWar",
+   "fin": "2026-12-14T02:59:32.000Z",
+   "id": "c-20261212T035932.000Z",
+   "m": [
+    {
+     "a": [],
+     "de": {
+      "e": 2,
+      "n": 1,
+      "p": 91
+     },
+     "n": "lko",
+     "pos": 1,
+     "t": "#QLC8LUVUQ",
+     "th": 12
+    },
+    {
+     "a": [
+      {
+       "d": "#LU29QQQLJ",
+       "dpos": 2,
+       "dth": 12,
+       "du": 174,
+       "e": 1,
+       "ne": 1,
+       "o": 9,
+       "p": 98
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "helma",
+     "pos": 2,
+     "t": "#Q290YP8V",
+     "th": 12
+    },
+    {
+     "a": [
+      {
+       "d": "#LVVCPYLQ0",
+       "dpos": 3,
+       "dth": 10,
+       "du": 147,
+       "e": 2,
+       "ne": 2,
+       "o": 1,
+       "p": 92
+      }
+     ],
+     "de": {
+      "e": 2,
+      "n": 2,
+      "p": 72
+     },
+     "n": "Kévin",
+     "pos": 3,
+     "t": "#R9Y20PC9Y",
+     "th": 11
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Jah's",
+     "pos": 4,
+     "t": "#LCP02RJYC",
+     "th": 10
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "ZorTex",
+     "pos": 5,
+     "t": "#R0V9L9Y82",
+     "th": 9
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Boulls02",
+     "pos": 6,
+     "t": "#GC2P0P2LR",
+     "th": 9
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Jean Peuxplus",
+     "pos": 7,
+     "t": "#GLY9QYYL2",
+     "th": 9
+    },
+    {
+     "a": [
+      {
+       "d": "#R2V8CV9Y2",
+       "dpos": 8,
+       "dth": 9,
+       "du": 154,
+       "e": 3,
+       "ne": 3,
+       "o": 10,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 2,
+      "n": 1,
+      "p": 93
+     },
+     "n": "helma89",
+     "pos": 8,
+     "t": "#R8CYRC2UG",
+     "th": 8
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Chacha",
+     "pos": 9,
+     "t": "#R22QCYYYV",
+     "th": 8
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Rhode0",
+     "pos": 10,
+     "t": "#QPC09Y9L9",
+     "th": 8
+    }
+   ],
+   "maj": "2026-12-13T05:58:40.905Z",
+   "prep": "2026-12-12T03:59:32.000Z",
+   "res": null,
+   "taille": 10,
+   "type": "c"
+  },
+  {
+   "adv": {
     "a": 4,
     "b": "https://api-assets.clashofclans.com/badges/70/dj3ZfJvmf1yg0G7ZyjTi0Cw0nTdQVuP7zm3l4pkV15k.png",
     "e": 11,
