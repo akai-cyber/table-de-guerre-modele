@@ -8131,24 +8131,24 @@
   },
   {
    "adv": {
-    "a": 14,
+    "a": 17,
     "b": "https://api-assets.clashofclans.com/badges/70/z_AY-3oj41_qb7jXFJ6IjjtOwU6G7QEQD82CMBOTAoY.png",
-    "e": 25,
+    "e": 29,
     "n": "baka babes",
-    "p": 90.8,
+    "p": 99.1,
     "t": "#2UY8JPVU8"
    },
    "apm": 2,
    "clan": {
-    "a": 13,
+    "a": 14,
     "b": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
-    "e": 26,
+    "e": 27,
     "n": "[T]_H_[M]",
-    "p": 96.3,
+    "p": 96.6,
     "t": "#2CJURJQC0"
    },
    "debut": "2026-12-13T02:59:32.000Z",
-   "etat": "inWar",
+   "etat": "warEnded",
    "fin": "2026-12-14T02:59:32.000Z",
    "id": "c-20261212T035932.000Z",
    "m": [
@@ -8199,9 +8199,9 @@
       }
      ],
      "de": {
-      "e": 0,
-      "n": 1,
-      "p": 45
+      "e": 3,
+      "n": 3,
+      "p": 100
      },
      "n": "helma",
      "pos": 2,
@@ -8219,12 +8219,22 @@
        "ne": 2,
        "o": 1,
        "p": 92
+      },
+      {
+       "d": "#LCV998P2V",
+       "dpos": 4,
+       "dth": 10,
+       "du": 110,
+       "e": 3,
+       "ne": 1,
+       "o": 28,
+       "p": 100
       }
      ],
      "de": {
-      "e": 2,
-      "n": 2,
-      "p": 72
+      "e": 3,
+      "n": 3,
+      "p": 100
      },
      "n": "Kévin",
      "pos": 3,
@@ -8413,9 +8423,9 @@
      "th": 8
     }
    ],
-   "maj": "2026-12-13T21:00:33.025Z",
+   "maj": "2026-12-14T09:29:01.516Z",
    "prep": "2026-12-12T03:59:32.000Z",
-   "res": null,
+   "res": "defaite",
    "taille": 10,
    "type": "c"
   },
