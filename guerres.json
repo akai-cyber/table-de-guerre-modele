@@ -8431,6 +8431,357 @@
   },
   {
    "adv": {
+    "a": 16,
+    "b": "https://api-assets.clashofclans.com/badges/70/BTiPbVkf_H-1erusxFEVWd-IOD2YL-37TdBeARNHuWE.png",
+    "e": 29,
+    "n": "KINGSLAYER",
+    "p": 68.47,
+    "t": "#2U008PYLG"
+   },
+   "apm": 2,
+   "clan": {
+    "a": 13,
+    "b": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
+    "e": 37,
+    "n": "[T]_H_[M]",
+    "p": 84.27,
+    "t": "#2CJURJQC0"
+   },
+   "debut": "2026-12-15T13:02:25.000Z",
+   "etat": "inWar",
+   "fin": "2026-12-16T13:02:25.000Z",
+   "id": "c-20261214T140225.000Z",
+   "m": [
+    {
+     "a": [
+      {
+       "d": "#QQYVJGVJ8",
+       "dpos": 1,
+       "dth": 14,
+       "du": 136,
+       "e": 2,
+       "ne": 2,
+       "o": 27,
+       "p": 87
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "wasaaa",
+     "pos": 1,
+     "t": "#LRLPJPLRY",
+     "th": 13
+    },
+    {
+     "a": [
+      {
+       "d": "#QU0QVY9GY",
+       "dpos": 2,
+       "dth": 12,
+       "du": 129,
+       "e": 3,
+       "ne": 3,
+       "o": 7,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "lko",
+     "pos": 2,
+     "t": "#QLC8LUVUQ",
+     "th": 12
+    },
+    {
+     "a": [
+      {
+       "d": "#GQR8RJLPP",
+       "dpos": 3,
+       "dth": 13,
+       "du": 113,
+       "e": 2,
+       "ne": 2,
+       "o": 1,
+       "p": 77
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Kévin",
+     "pos": 3,
+     "t": "#R9Y20PC9Y",
+     "th": 11
+    },
+    {
+     "a": [
+      {
+       "d": "#R80UV08GV",
+       "dpos": 4,
+       "dth": 10,
+       "du": 106,
+       "e": 3,
+       "ne": 3,
+       "o": 5,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Jah's",
+     "pos": 4,
+     "t": "#LCP02RJYC",
+     "th": 10
+    },
+    {
+     "a": [
+      {
+       "d": "#RYCUGV88L",
+       "dpos": 5,
+       "dth": 10,
+       "du": 83,
+       "e": 3,
+       "ne": 3,
+       "o": 24,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 2,
+      "n": 1,
+      "p": 67
+     },
+     "n": "quetin",
+     "pos": 5,
+     "t": "#G08PLCGJU",
+     "th": 10
+    },
+    {
+     "a": [
+      {
+       "d": "#R9QUPJ8G0",
+       "dpos": 6,
+       "dth": 9,
+       "du": 58,
+       "e": 3,
+       "ne": 3,
+       "o": 6,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "ZorTex",
+     "pos": 6,
+     "t": "#R0V9L9Y82",
+     "th": 9
+    },
+    {
+     "a": [
+      {
+       "d": "#R2YQGU902",
+       "dpos": 9,
+       "dth": 8,
+       "du": 76,
+       "e": 3,
+       "ne": 3,
+       "o": 20,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Boulls02",
+     "pos": 7,
+     "t": "#GC2P0P2LR",
+     "th": 9
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 2,
+      "n": 1,
+      "p": 84
+     },
+     "n": "Jean Peuxplus",
+     "pos": 8,
+     "t": "#GLY9QYYL2",
+     "th": 9
+    },
+    {
+     "a": [
+      {
+       "d": "#YGP29VGCV",
+       "dpos": 7,
+       "dth": 9,
+       "du": 92,
+       "e": 3,
+       "ne": 3,
+       "o": 18,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 1,
+      "n": 2,
+      "p": 76
+     },
+     "n": "noraudu_5594",
+     "pos": 9,
+     "t": "#GYYU828R2",
+     "th": 9
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "LePigeon",
+     "pos": 10,
+     "t": "#R9P9CPRGC",
+     "th": 9
+    },
+    {
+     "a": [
+      {
+       "d": "#R9PJJQ0PP",
+       "dpos": 11,
+       "dth": 9,
+       "du": 71,
+       "e": 3,
+       "ne": 3,
+       "o": 2,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "helma89",
+     "pos": 11,
+     "t": "#R8CYRC2UG",
+     "th": 9
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 2,
+      "p": 100
+     },
+     "n": "Baxouu",
+     "pos": 12,
+     "t": "#R20P8GYC2",
+     "th": 8
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 3,
+      "p": 100
+     },
+     "n": "Chacha",
+     "pos": 13,
+     "t": "#R22QCYYYV",
+     "th": 8
+    },
+    {
+     "a": [
+      {
+       "d": "#RYV2QRVVR",
+       "dpos": 15,
+       "dth": 7,
+       "du": 72,
+       "e": 3,
+       "ne": 3,
+       "o": 12,
+       "p": 100
+      },
+      {
+       "d": "#G29YV0Y0U",
+       "dpos": 8,
+       "dth": 8,
+       "du": 140,
+       "e": 3,
+       "ne": 3,
+       "o": 13,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 2,
+      "p": 100
+     },
+     "n": "Ra jay3.0",
+     "pos": 14,
+     "t": "#R82VLYPU2",
+     "th": 8
+    },
+    {
+     "a": [
+      {
+       "d": "#RYJ88P2VY",
+       "dpos": 14,
+       "dth": 8,
+       "du": 81,
+       "e": 3,
+       "ne": 3,
+       "o": 19,
+       "p": 100
+      },
+      {
+       "d": "#GUG09G0QG",
+       "dpos": 12,
+       "dth": 9,
+       "du": 156,
+       "e": 3,
+       "ne": 3,
+       "o": 21,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Rhode0",
+     "pos": 15,
+     "t": "#QPC09Y9L9",
+     "th": 8
+    }
+   ],
+   "maj": "2026-12-16T02:46:13.690Z",
+   "prep": "2026-12-14T14:02:25.000Z",
+   "res": null,
+   "taille": 15,
+   "type": "c"
+  },
+  {
+   "adv": {
     "a": 4,
     "b": "https://api-assets.clashofclans.com/badges/70/dj3ZfJvmf1yg0G7ZyjTi0Cw0nTdQVuP7zm3l4pkV15k.png",
     "e": 11,
