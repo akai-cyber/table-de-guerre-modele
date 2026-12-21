@@ -9079,15 +9079,15 @@
    },
    "apm": 2,
    "clan": {
-    "a": 21,
+    "a": 23,
     "b": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
-    "e": 51,
+    "e": 56,
     "n": "[T]_H_[M]",
-    "p": 92,
+    "p": 97.35,
     "t": "#2CJURJQC0"
    },
    "debut": "2026-12-20T06:16:04.000Z",
-   "etat": "inWar",
+   "etat": "warEnded",
    "fin": "2026-12-21T06:16:04.000Z",
    "id": "c-20261219T071604.000Z",
    "m": [
@@ -9125,7 +9125,28 @@
      "th": 19
     },
     {
-     "a": [],
+     "a": [
+      {
+       "d": "#QJ20G8YYC",
+       "dpos": 5,
+       "dth": 13,
+       "du": 111,
+       "e": 3,
+       "ne": 2,
+       "o": 39,
+       "p": 100
+      },
+      {
+       "d": "#G22Q2LUV2",
+       "dpos": 6,
+       "dth": 12,
+       "du": 78,
+       "e": 3,
+       "ne": 3,
+       "o": 40,
+       "p": 100
+      }
+     ],
      "de": {
       "e": 3,
       "n": 1,
@@ -9555,9 +9576,9 @@
      "th": 8
     }
    ],
-   "maj": "2026-12-21T01:10:19.496Z",
+   "maj": "2026-12-21T07:13:37.859Z",
    "prep": "2026-12-19T07:16:04.000Z",
-   "res": null,
+   "res": "victoire",
    "taille": 20,
    "type": "c"
   },
