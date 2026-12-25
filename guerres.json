@@ -10007,6 +10007,189 @@
   },
   {
    "adv": {
+    "a": 11,
+    "b": "https://api-assets.clashofclans.com/badges/70/IzwPpb9PtzRA3cOyrGB71pjJ4bKo9Ud5onMSLgMN_bw.png",
+    "e": 30,
+    "n": "CLASH KING",
+    "p": 100,
+    "t": "#2C2URPC22"
+   },
+   "apm": 2,
+   "clan": {
+    "a": 3,
+    "b": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
+    "e": 8,
+    "n": "[T]_H_[M]",
+    "p": 29.3,
+    "t": "#2CJURJQC0"
+   },
+   "debut": "2026-12-25T08:09:20.000Z",
+   "etat": "inWar",
+   "fin": "2026-12-26T08:09:20.000Z",
+   "id": "c-20261224T090920.000Z",
+   "m": [
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "kader",
+     "pos": 1,
+     "t": "#L8RYP0U8L",
+     "th": 19
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Jah's 2",
+     "pos": 2,
+     "t": "#G8CC288CR",
+     "th": 14
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "wasaaa",
+     "pos": 3,
+     "t": "#LRLPJPLRY",
+     "th": 13
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "kdkdle",
+     "pos": 4,
+     "t": "#LRJ9QVJ8Y",
+     "th": 13
+    },
+    {
+     "a": [
+      {
+       "d": "#GYVJQP2G0",
+       "dpos": 5,
+       "dth": 11,
+       "du": 175,
+       "e": 2,
+       "ne": 2,
+       "o": 14,
+       "p": 93
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Kévin",
+     "pos": 5,
+     "t": "#R9Y20PC9Y",
+     "th": 11
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Jah's",
+     "pos": 6,
+     "t": "#LCP02RJYC",
+     "th": 10
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 2,
+      "p": 100
+     },
+     "n": "Boulls02",
+     "pos": 7,
+     "t": "#GC2P0P2LR",
+     "th": 10
+    },
+    {
+     "a": [
+      {
+       "d": "#R8Y2LRV9R",
+       "dpos": 8,
+       "dth": 8,
+       "du": 42,
+       "e": 3,
+       "ne": 3,
+       "o": 12,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Chacha",
+     "pos": 8,
+     "t": "#R22QCYYYV",
+     "th": 8
+    },
+    {
+     "a": [
+      {
+       "d": "#R0CLP2V89",
+       "dpos": 9,
+       "dth": 8,
+       "du": 56,
+       "e": 3,
+       "ne": 3,
+       "o": 1,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "AMILCAR",
+     "pos": 9,
+     "t": "#RL2R9LL0L",
+     "th": 8
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Lulu",
+     "pos": 10,
+     "t": "#QVGR8VP8L",
+     "th": 8
+    }
+   ],
+   "maj": "2026-12-25T15:03:06.689Z",
+   "prep": "2026-12-24T09:09:20.000Z",
+   "res": null,
+   "taille": 10,
+   "type": "c"
+  },
+  {
+   "adv": {
     "a": 4,
     "b": "https://api-assets.clashofclans.com/badges/70/dj3ZfJvmf1yg0G7ZyjTi0Cw0nTdQVuP7zm3l4pkV15k.png",
     "e": 11,
