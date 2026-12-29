@@ -10296,6 +10296,189 @@
   {
    "adv": {
     "a": 4,
+    "b": "https://api-assets.clashofclans.com/badges/70/U9zGUYmIz7ytvL_olaMFjTrV-ZYMf3c_ZBAeixPRntU.png",
+    "e": 12,
+    "n": "Megapus",
+    "p": 40,
+    "t": "#2RQL889UR"
+   },
+   "apm": 2,
+   "clan": {
+    "a": 3,
+    "b": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
+    "e": 9,
+    "n": "[T]_H_[M]",
+    "p": 30,
+    "t": "#2CJURJQC0"
+   },
+   "debut": "2026-12-29T03:28:33.000Z",
+   "etat": "inWar",
+   "fin": "2026-12-30T03:28:33.000Z",
+   "id": "c-20261228T042833.000Z",
+   "m": [
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "kader",
+     "pos": 1,
+     "t": "#L8RYP0U8L",
+     "th": 19
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Kévin",
+     "pos": 2,
+     "t": "#R9Y20PC9Y",
+     "th": 11
+    },
+    {
+     "a": [
+      {
+       "d": "#GJCQ0LLJY",
+       "dpos": 3,
+       "dth": 10,
+       "du": 78,
+       "e": 3,
+       "ne": 3,
+       "o": 5,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "zeud59_2",
+     "pos": 3,
+     "t": "#R9YRLGLUV",
+     "th": 11
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Boulls02",
+     "pos": 4,
+     "t": "#GC2P0P2LR",
+     "th": 10
+    },
+    {
+     "a": [
+      {
+       "d": "#R9QRJQJV9",
+       "dpos": 5,
+       "dth": 10,
+       "du": 116,
+       "e": 3,
+       "ne": 3,
+       "o": 7,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "Jean Peuxplus",
+     "pos": 5,
+     "t": "#GLY9QYYL2",
+     "th": 10
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "كمال",
+     "pos": 6,
+     "t": "#R8CYJ9RY8",
+     "th": 9
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 3,
+      "n": 1,
+      "p": 100
+     },
+     "n": "nrk83k",
+     "pos": 7,
+     "t": "#RYJJ0YR09",
+     "th": 9
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Chacha",
+     "pos": 8,
+     "t": "#R22QCYYYV",
+     "th": 9
+    },
+    {
+     "a": [
+      {
+       "d": "#QGY0GY8PV",
+       "dpos": 9,
+       "dth": 7,
+       "du": 93,
+       "e": 3,
+       "ne": 3,
+       "o": 4,
+       "p": 100
+      }
+     ],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "AMILCAR",
+     "pos": 9,
+     "t": "#RL2R9LL0L",
+     "th": 8
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Lulu",
+     "pos": 10,
+     "t": "#QVGR8VP8L",
+     "th": 8
+    }
+   ],
+   "maj": "2026-12-29T11:26:28.806Z",
+   "prep": "2026-12-28T04:28:33.000Z",
+   "res": null,
+   "taille": 10,
+   "type": "c"
+  },
+  {
+   "adv": {
+    "a": 4,
     "b": "https://api-assets.clashofclans.com/badges/70/dj3ZfJvmf1yg0G7ZyjTi0Cw0nTdQVuP7zm3l4pkV15k.png",
     "e": 11,
     "n": "Kurd clan",
