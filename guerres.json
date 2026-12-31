@@ -10573,6 +10573,156 @@
   },
   {
    "adv": {
+    "a": 0,
+    "b": "https://api-assets.clashofclans.com/badges/70/ZR2qF-OuWEVK5HsVAo8cl9ZUfjB6ePlt8oPypWrWrRw.png",
+    "e": 0,
+    "n": "محرم وایمندی",
+    "p": 0,
+    "t": "#2CGGJ0R9L"
+   },
+   "apm": 2,
+   "clan": {
+    "a": 0,
+    "b": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
+    "e": 0,
+    "n": "[T]_H_[M]",
+    "p": 0,
+    "t": "#2CJURJQC0"
+   },
+   "debut": "2026-12-31T07:46:06.000Z",
+   "etat": "inWar",
+   "fin": "2027-01-01T07:46:06.000Z",
+   "id": "c-20261230T084606.000Z",
+   "m": [
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "kader",
+     "pos": 1,
+     "t": "#L8RYP0U8L",
+     "th": 19
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "kdkdle",
+     "pos": 2,
+     "t": "#LRJ9QVJ8Y",
+     "th": 13
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Kévin",
+     "pos": 3,
+     "t": "#R9Y20PC9Y",
+     "th": 11
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Boulls02",
+     "pos": 4,
+     "t": "#GC2P0P2LR",
+     "th": 10
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Jean Peuxplus",
+     "pos": 5,
+     "t": "#GLY9QYYL2",
+     "th": 10
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "كمال",
+     "pos": 6,
+     "t": "#R8CYJ9RY8",
+     "th": 10
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "nrk83k",
+     "pos": 7,
+     "t": "#RYJJ0YR09",
+     "th": 10
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Chacha",
+     "pos": 8,
+     "t": "#R22QCYYYV",
+     "th": 9
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "AMILCAR",
+     "pos": 9,
+     "t": "#RL2R9LL0L",
+     "th": 8
+    },
+    {
+     "a": [],
+     "de": {
+      "e": 0,
+      "n": 0,
+      "p": 0
+     },
+     "n": "Lulu",
+     "pos": 10,
+     "t": "#QVGR8VP8L",
+     "th": 8
+    }
+   ],
+   "maj": "2026-12-31T08:19:11.559Z",
+   "prep": "2026-12-30T08:46:06.000Z",
+   "res": null,
+   "taille": 10,
+   "type": "c"
+  },
+  {
+   "adv": {
     "a": 4,
     "b": "https://api-assets.clashofclans.com/badges/70/dj3ZfJvmf1yg0G7ZyjTi0Cw0nTdQVuP7zm3l4pkV15k.png",
     "e": 11,
