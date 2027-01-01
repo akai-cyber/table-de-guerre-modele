@@ -10573,24 +10573,24 @@
   },
   {
    "adv": {
-    "a": 4,
+    "a": 5,
     "b": "https://api-assets.clashofclans.com/badges/70/ZR2qF-OuWEVK5HsVAo8cl9ZUfjB6ePlt8oPypWrWrRw.png",
-    "e": 10,
+    "e": 13,
     "n": "محرم وایمندی",
-    "p": 37.7,
+    "p": 47.7,
     "t": "#2CGGJ0R9L"
    },
    "apm": 2,
    "clan": {
-    "a": 10,
+    "a": 11,
     "b": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
-    "e": 23,
+    "e": 26,
     "n": "[T]_H_[M]",
-    "p": 79.8,
+    "p": 89.8,
     "t": "#2CJURJQC0"
    },
    "debut": "2026-12-31T07:46:06.000Z",
-   "etat": "inWar",
+   "etat": "warEnded",
    "fin": "2027-01-01T07:46:06.000Z",
    "id": "c-20261230T084606.000Z",
    "m": [
@@ -10718,12 +10718,22 @@
        "ne": 3,
        "o": 7,
        "p": 100
+      },
+      {
+       "d": "#R8GVJCU0C",
+       "dpos": 7,
+       "dth": 9,
+       "du": 82,
+       "e": 3,
+       "ne": 3,
+       "o": 15,
+       "p": 100
       }
      ],
      "de": {
-      "e": 0,
-      "n": 0,
-      "p": 0
+      "e": 3,
+      "n": 1,
+      "p": 100
      },
      "n": "كمال",
      "pos": 6,
@@ -10767,7 +10777,7 @@
      "a": [],
      "de": {
       "e": 0,
-      "n": 0,
+      "n": 1,
       "p": 0
      },
      "n": "Chacha",
@@ -10821,9 +10831,9 @@
      "th": 8
     }
    ],
-   "maj": "2027-01-01T02:41:28.172Z",
+   "maj": "2027-01-01T10:17:48.889Z",
    "prep": "2026-12-30T08:46:06.000Z",
-   "res": null,
+   "res": "victoire",
    "taille": 10,
    "type": "c"
   },
